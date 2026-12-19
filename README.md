@@ -2,7 +2,7 @@
 
 A dark [Omarchy](https://omarchy.org) desktop theme inspired by Newfoundland — a North Atlantic night, fog off the Narrows, drifting spring icebergs, coastal lighthouses, and the jellybean row houses of St. John's.
 
-Ships with a complete `colors.toml` palette, **5 curated wallpapers**, and **5 matching 7.5-second animated background intros** (`backgrounds/intros/*.mp4`) built for Omarchy's wallpaper engine (`owe`).
+Ships with a complete `colors.toml` palette, **6 curated wallpapers**, and **6 matching 7.5-second animated background intros** (`backgrounds/intros/*.mp4`) built for Omarchy's wallpaper engine (`owe`).
 
 ![Newfoundland Theme Preview](preview.png)
 
@@ -18,7 +18,7 @@ Then switch to it:
 omarchy theme set newfoundland
 ```
 
-To cycle through all five wallpapers (and trigger each animated intro):
+To cycle through all six wallpapers (and trigger each animated intro):
 
 ```bash
 omarchy theme bg next
@@ -56,6 +56,7 @@ Every wallpaper includes a matching 7.5-second, 30 fps H.264 (`yuv420p`) intro v
 | **3 — Iceberg Arch** (`3-iceberg-arch.jpg`) | Golden water-caustic reflections dancing up wet sculpted glacial ice, soft sunbeams & mist curling through the arch, spindrift glints, and calm waterline ripples | ![Iceberg Arch](backgrounds/3-iceberg-arch.jpg) |
 | **4 — Lighthouse** (`4-lighthouse.jpg`) | 3D rotating dual-beam Fresnel beacon flash, surging Atlantic surf, rising backlit sea spray, and drifting coastal storm clouds | ![Lighthouse](backgrounds/4-lighthouse.jpg) |
 | **5 — Hometown Cove** (`5-hometown-cove.jpg`) | Pre-dawn blue hour with morning stars rising into a warm tangerine-orange Newfoundland sunrise reflected across a rippling pack-ice cove and overturned dory | ![Hometown Cove](backgrounds/5-hometown-cove.jpg) |
+| **6 — Jellybean Row** (`6-jellybean-row.jpg`) | Twilight blue-hour glide along St. John's colorful Victorian clapboard row houses with drifting Narrows fog off Signal Hill, twinkling stars & harbour lights, staggered glowing windows and maritime streetlamps, and rain-wet street reflections | ![Jellybean Row](backgrounds/6-jellybean-row.jpg) |
 
 ## Repository Structure
 
@@ -71,12 +72,14 @@ omarchy-newfoundland-theme/
     ├── 3-iceberg-arch.jpg
     ├── 4-lighthouse.jpg
     ├── 5-hometown-cove.jpg
+    ├── 6-jellybean-row.jpg
     └── intros/
         ├── 1-fogo-island.mp4
         ├── 2-iceberg-alley.mp4
         ├── 3-iceberg-arch.mp4
         ├── 4-lighthouse.mp4
-        └── 5-hometown-cove.mp4
+        ├── 5-hometown-cove.mp4
+        └── 6-jellybean-row.mp4
 ```
 
 ## License
