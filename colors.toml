@@ -1,0 +1,37 @@
+mode = "dark"
+
+# Newfoundland: a North Atlantic night, fog off the Narrows,
+# icebergs, and the jellybean row houses of St. John's.
+
+accent = "#7fc8d8"
+selection = "#263544"
+muted = "#4a5c6b"
+
+splash_accent = "#7fc8d8"
+splash_foreground = "#e3eaee"
+
+background = "#131b23"
+dark_background = "#0e141a"
+darker_background = "#0a0f13"
+lighter_background = "#1c2731"
+
+foreground = "#cfd9df"
+dark_foreground = "#6b7f8e"
+light_foreground = "#dde5ea"
+bright_foreground = "#eef3f6"
+
+red = "#e8665e"
+yellow = "#f0c35a"
+orange = "#f08c4f"
+green = "#8cc48a"
+cyan = "#7fc8d8"
+blue = "#72a2dc"
+magenta = "#c690c8"
+brown = "#8a6a4f"
+
+bright_red = "#ff8178"
+bright_yellow = "#ffd97a"
+bright_green = "#a9dea5"
+bright_cyan = "#a6e1ec"
+bright_blue = "#96bdf0"
+bright_magenta = "#ddaee0"
