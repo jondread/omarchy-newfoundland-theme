@@ -1,3 +1,5 @@
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/newfoundland)
+
 # Omarchy Newfoundland Theme
 
 A dark [Omarchy](https://omarchy.org) desktop theme inspired by Newfoundland — a North Atlantic night, fog off the Narrows, drifting spring icebergs, coastal lighthouses, and the jellybean row houses of St. John's.
